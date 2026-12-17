@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.2](https://github.com/gufranco/kiban/compare/v1.1.1...v1.1.2) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([4260d5e](https://github.com/gufranco/kiban/commit/4260d5e50832a77a5d6ebd2f73cf589b8832a7f5))
+
 ## [1.1.1](https://github.com/gufranco/kiban/compare/v1.1.0...v1.1.1) (2026-11-04)
 
 
